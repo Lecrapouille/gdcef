@@ -7,6 +7,9 @@ browser for your 2D and 3D games through your gdscripts for Linux, Windows
 and MacOS. We have named this CEF GDExtension `gdCEF`.
 
 This document supposes you want to compile gdCEF module for Godot 4.2+ for Linux, Windows and MacOS. Otherwise, you can find prebuilt artifacts at https://github.com/Lecrapouille/gdcef/releases.
+## Just installing without compiling
+
+For prebuilt binaries, see [I do not want to compile GDCEF!](#i-do-not-want-to-compile-gdcef).
 
 ## Prerequisites for compiling the GDExtension
 
@@ -137,4 +140,4 @@ The module automatically detects its location at runtime, so no recompilation is
 
 ## I do not want to compile GDCEF!
 
-If you prefer not to compile GDCEF, you can download prebuilt artifacts from [GitHub Releases](https://github.com/Lecrapouille/gdcef/releases). Simply download the archive for your platform and extract the `cef_artifacts` folder into your Godot project.
+If you prefer not to compile GDCEF, you can download prebuilt artifacts from [GitHub Releases](https://github.com/Lecrapouille/gdcef/releases). Simply download the archive for your platform and extract the `cef_artifacts` folder into your Godot project. The `cef_artifacts` folder must be located directly in the project root directory. May not work inside any subdirectories.
